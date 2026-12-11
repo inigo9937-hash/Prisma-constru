@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PRISMA-ERGO</string>
+    <string name="app_subtitle">Construcción</string>
+    <string name="app_version">v2.2.1</string>
+    <string name="disclaimer_title">Herramienta de apoyo, no sustituye la formación ni las obligaciones de prevención.</string>
+    <string name="disclaimer_body">No reemplaza la evaluación de riesgos, la vigilancia de la salud, la supervisión técnica, los permisos de trabajo, el uso de EPI ni el criterio del profesional de PRL. No es un diagnóstico médico.</string>
+    <string name="login_eyebrow">ACCESO TÉCNICO</string>
+    <string name="login_subtitle">Ergonomía participativa para obras y fases constructivas.</string>
+    <string name="login_password_label">Contraseña de acceso</string>
+    <string name="login_submit_button">Entrar al panel técnico</string>
+    <string name="login_demo_button">Acceso rápido (Obra Demo)</string>
+    <string name="login_survey_button">Responder encuesta anónima (QR)</string>
+    <string name="error_invalid_password">Contraseña incorrecta. Verifica la clave de acceso técnico.</string>
+    <string name="error_no_active_license">No hay una licencia activa y vigente. Reactiva o emite una licencia.</string>
+</resources>

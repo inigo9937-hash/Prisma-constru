@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="PRISMA-ERGO Construcción">
-  <rect width="128" height="128" rx="26" fill="#0f172a"/>
-  <path d="M28 72c0-23 16-41 36-41s36 18 36 41" fill="#f59e0b"/>
-  <rect x="18" y="70" width="92" height="14" rx="7" fill="#fbbf24"/>
-  <path d="M64 34v34" stroke="#0f172a" stroke-width="8" stroke-linecap="round"/>
-  <path d="M38 94h52" stroke="#e2e8f0" stroke-width="8" stroke-linecap="round"/>
-  <path d="M48 108h32" stroke="#64748b" stroke-width="6" stroke-linecap="round"/>
-</svg>
